@@ -1,4 +1,4 @@
-Based on the example below, you can see how the icons were implemented in the project.
+Based on the example below, you can see how icons can be implemented in the project.
 
 ## **Custom Component**
 
